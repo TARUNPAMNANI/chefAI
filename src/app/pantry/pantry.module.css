@@ -1,0 +1,66 @@
+.pantry {
+    animation: fadeIn 0.4s ease;
+}
+
+.addBar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.addBar .input-field {
+    max-width: 400px;
+}
+
+.section {
+    margin-bottom: 32px;
+}
+
+.sectionTitle {
+    font-family: var(--font-heading);
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.count {
+    background: var(--gold-glow);
+    color: var(--gold);
+    padding: 2px 10px;
+    border-radius: var(--radius-full);
+    font-size: 0.8rem;
+    font-family: var(--font-body);
+}
+
+.tagGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.loadingGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skeleton {
+    width: 100px;
+    height: 34px;
+    border-radius: var(--radius-full);
+    background: linear-gradient(90deg, var(--surface) 25%, var(--surface-hover) 50%, var(--surface) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+@media (max-width: 768px) {
+    .addBar {
+        flex-direction: column;
+    }
+
+    .addBar .input-field {
+        max-width: 100%;
+    }
+}

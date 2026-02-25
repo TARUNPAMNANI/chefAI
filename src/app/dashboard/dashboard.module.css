@@ -1,0 +1,90 @@
+.dashboard {
+    animation: fadeIn 0.4s ease;
+}
+
+.topRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.calorieCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.ringCenter {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.calorieStats {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    width: 100%;
+}
+
+.calorieStats>div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.calLabel {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.calValue {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--gold);
+}
+
+.macroCard {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.streakCard {
+    margin-bottom: 20px;
+}
+
+.streakHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.streakBadge {
+    background: var(--gold-glow);
+    color: var(--gold);
+    padding: 6px 14px;
+    border-radius: var(--radius-full);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.recipesSection {
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    .topRow {
+        grid-template-columns: 1fr;
+    }
+
+    .calorieStats {
+        gap: 20px;
+    }
+}

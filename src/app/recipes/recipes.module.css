@@ -1,0 +1,91 @@
+.recipes {
+    animation: fadeIn 0.4s ease;
+}
+
+.headerRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.filterBtn {
+    padding: 8px 20px;
+    border-radius: var(--radius-full);
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    background: var(--surface);
+    border: 1px solid var(--surface-border);
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.filterBtn:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+.filterActive {
+    background: var(--gold);
+    color: var(--bg);
+    border-color: var(--gold);
+}
+
+.filterActive:hover {
+    background: var(--gold-dim);
+    color: var(--bg);
+}
+
+.recipeSkeleton {
+    background: var(--surface);
+    border: 1px solid var(--surface-border);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.skeletonEmoji {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, var(--surface) 25%, var(--surface-hover) 50%, var(--surface) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+.skeletonLine {
+    height: 18px;
+    width: 70%;
+    border-radius: 8px;
+    background: linear-gradient(90deg, var(--surface) 25%, var(--surface-hover) 50%, var(--surface) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+.skeletonLineShort {
+    height: 14px;
+    width: 50%;
+    border-radius: 8px;
+    background: linear-gradient(90deg, var(--surface) 25%, var(--surface-hover) 50%, var(--surface) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+@media (max-width: 768px) {
+    .headerRow {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+    }
+}
